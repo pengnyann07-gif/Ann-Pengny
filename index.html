@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product - Shirts Online Store</title>
+    <style>
+        * {
+            box-sizing: border-box; 
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #0db1db;
+            overflow-x: hidden; 
+        }
+        h2 {
+            text-align: center;
+            color: #050404;
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%; 
+            margin: 0 auto;
+            border-collapse: collapse;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            background-color: rgb(243, 245, 239);
+            word-wrap: break-word;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 2px solid #000000;
+        }
+        th {
+            background-color: #fffefe;
+            font-weight: bold;
+        }
+        tr:hover {
+            background-color: #ffffff;
+        }
+        img {
+            width: 50px;
+            height: 50px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        .in-stock {
+            color: green;
+            font-weight: bold;
+        }
+        .out-of-stock {
+            color: red;
+            font-weight: bold;
+        }
+
+        @media screen and (max-width: 600px) {
+            table, thead, tbody, th, td, tr {
+                display: block;
+                width: 100%;
+            }
+            thead tr {
+                display: none;
+            }
+            tr {
+                margin-bottom: 15px;
+                border-bottom: 2px solid #ccc;
+            }
+            td {
+                text-align: right;
+                padding-left: 50%;
+                position: relative;
+            }
+            td::before {
+                content: attr(data-label);
+                position: absolute;
+                left: 15px;
+                width: 45%;
+                text-align: left;
+                font-weight: bold;
+            }
+            img {
+                width: 40px;
+                height: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h2>Product - Shirts Online Store</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Photo</th>
+                <th>Product Name</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>In Stock</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td data-label="Photo"><img src="https://xcdn.next.co.uk/COMMON/Items/Default/Default/ItemImages/AltItemShot/315x472/880315s6.jpg" alt="Cotton T-Shirt"></td>
+                <td data-label="Product Name">Cotton T-Shirt</td>
+                <td data-label="Price">$15.99</td>
+                <td data-label="Quantity">50</td>
+                <td data-label="In Stock" class="in-stock">Yes</td>
+            </tr>
+            <tr>
+                <td data-label="Photo"><img src="https://www.mrporter.com/variants/images/1647597313248143/in/w2000_q60.jpg" alt="Polo Shirt"></td>
+                <td data-label="Product Name">Polo Shirt</td>
+                <td data-label="Price">$22.50</td>
+                <td data-label="Quantity">30</td>
+                <td data-label="In Stock" class="in-stock">Yes</td>
+            </tr>
+            <tr>
+                <td data-label="Photo"><img src="https://m.media-amazon.com/images/I/61DThd1NgtL._AC_UY1000_.jpg" alt="Graphic Hoodie"></td>
+                <td data-label="Product Name">Graphic Hoodie</td>
+                <td data-label="Price">$35.00</td>
+                <td data-label="Quantity">0</td>
+                <td data-label="In Stock" class="out-of-stock">No</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
